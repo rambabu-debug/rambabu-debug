@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hi there! I'm Rambabu H 👋
 
 I am a Computer Science student at Mohan Babu University (CGPA: 9.83) and an aspiring Software Engineer. I specialize in building robust, highly available, and observable distributed backend systems using Java, Spring Boot, and Microservices.
